@@ -1,0 +1,30 @@
+# Dependencies and virtual environments
+node_modules/
+.venv/
+venv/
+ENV/
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+coverage/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
